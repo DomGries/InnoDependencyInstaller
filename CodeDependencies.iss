@@ -986,7 +986,7 @@ begin
     'powershell7.msi',
     Dependency_PassiveOrQuiet('/passive', '/quiet') + ' /norestart',
     'PowerShell 7',
-    Dependency_StringWin('https://github.com/PowerShell/PowerShell/releases/download/v7.6.10/PowerShell-7.6.10-win-x86.msi', 'https://github.com/PowerShell/PowerShell/releases/download/v7.6.10/PowerShell-7.6.10-win-x64.msi', 'https://github.com/PowerShell/PowerShell/releases/download/v7.6.10/PowerShell-7.6.10-win-arm64.msi'),
-    Dependency_StringWin('11effd627102455791c22bc06528633c775803f91fea295f96fa6386e7e881a6', '7d8daea48b450d4d62fcd1ac4d6faa7ac2db5e11aba5061ee81b7496adca8c07', '732af00c51162ecb6826ba630f19bf6536c3ce7c3b740160660ddcfb51606780'),
+    Dependency_StringWin('https://download.microsoft.com/download/8f7d1a45-3e9e-44ef-8dae-a58ca302e73f/PowerShell-7.6.11-win-x86.msi', 'https://download.microsoft.com/download/8f7d1a45-3e9e-44ef-8dae-a58ca302e73f/PowerShell-7.6.11-win-x64.msi', 'https://download.microsoft.com/download/8f7d1a45-3e9e-44ef-8dae-a58ca302e73f/PowerShell-7.6.11-win-arm64.msi'),
+    Dependency_StringWin('adcc6560d7367c7c09880d1e41856859785edffcf3f9f5cd39985bfda74401d6', '630c66f5d33cc658b30a3d1df597da9a02324a8704f4a912d20a99a09ab9db87', 'acb5b9c62d4ee060a62421e6fb1e862707a34ae1e850f989691f0fc3477aa72b'),
     False, False);
 end;
