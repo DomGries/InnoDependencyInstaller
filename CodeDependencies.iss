@@ -720,13 +720,13 @@ end;
 
 procedure Dependency_AddWebView2;
 begin
-  // https://developer.microsoft.com/en-us/microsoft-edge/webview2 - 158.0.4370.61
+  // https://developer.microsoft.com/en-us/microsoft-edge/webview2 - 159.0.4402.55
   Dependency_AddLatestIfMissing(not Dependency_IsWebView2Installed(HKLM32) and not Dependency_IsWebView2Installed(HKCU),
     'MicrosoftEdgeWebView2RuntimeInstaller.exe',
     '/silent /install',
     'WebView2 Runtime',
-    Dependency_StringWin('https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/d3d812c0-7717-4e07-af5d-1d6c289ee056/MicrosoftEdgeWebView2RuntimeInstallerX86.exe', 'https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/c9f98371-ad68-4ab8-b2d1-35c992a924bd/MicrosoftEdgeWebView2RuntimeInstallerX64.exe', 'https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/e4520f90-90ec-4ba5-b0a9-aa2505e1053a/MicrosoftEdgeWebView2RuntimeInstallerARM64.exe'),
-    Dependency_StringWin('f36950a654f91575c717cafec20ab0a5c49c4f642c942ecf920944c782577a82', 'e5b687c6ac28691e4d367f2f697e702f387cac7d41c3eacb28a81af1661ad81b', '631ed85e0ef396812afb4e3f02bf9513ae50b483c1584a2c7ace0cd4230799ff'),
+    Dependency_StringWin('https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/68fdaf07-0f94-4821-be8f-ecda130762e3/MicrosoftEdgeWebView2RuntimeInstallerX86.exe', 'https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/43207df9-e138-4c66-b6d4-73b5f82d6702/MicrosoftEdgeWebView2RuntimeInstallerX64.exe', 'https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/3cc7f18c-c8e7-455d-b497-7977011cf328/MicrosoftEdgeWebView2RuntimeInstallerARM64.exe'),
+    Dependency_StringWin('5a9b2ae39b7326e019c89c08ee61de8bd5c0dab530f3f5e54d6ea10ecba2b14c', '00e9d4b9a1fc262393234092f4aa5ec565479caed2801d2df01634a7429674eb', '9de5d7b4c4738b43acfea5da31617f6b401c1b4ae30afbd2f52e44a1d79faa91'),
     Dependency_Latest('https://go.microsoft.com/fwlink/p/?LinkId=2124703'),
     False, False);
 end;
@@ -976,8 +976,8 @@ begin
 end;
 
 procedure Dependency_AddPython313; begin Dependency_AddPython('3.13', Dependency_String('https://www.python.org/ftp/python/3.13.17/python-3.13.17.exe', 'https://www.python.org/ftp/python/3.13.17/python-3.13.17-amd64.exe', 'https://www.python.org/ftp/python/3.13.17/python-3.13.17-arm64.exe'), Dependency_String('91cd5b0293162e11c5599f80dc5bd14658cf086c8234a3117b58cfcb93c4eff3', '5da012101ba2e17113a9a1cd901e9ce1441086f2b7ecb5de06ec94163899a190', '3089a1977c32b26f5078e5a7d0285b7a861b8c96250c5dac3b6af59fbe9e9a75')); end;
-procedure Dependency_AddPython314; begin Dependency_AddPython('3.14', Dependency_String('https://www.python.org/ftp/python/3.14.10/python-3.14.10.exe', 'https://www.python.org/ftp/python/3.14.10/python-3.14.10-amd64.exe', 'https://www.python.org/ftp/python/3.14.10/python-3.14.10-arm64.exe'), Dependency_String('c8f1a16db9afd76ca74b5f8e28eeaad408bca10894c9d080443bde83def3ed09', '92480239264744fe0386a1bd8275786fefa126e3129e56a68e22b52c73329965', '5b9547e4edae2f6fb2fbfec5e26cf91b4ea191e3b07f7727d5a2c5c2cca93ed3')); end;
-procedure Dependency_AddPython315; begin Dependency_AddPython('3.15', Dependency_String('https://www.python.org/ftp/python/3.15.2/python-3.15.2.exe', 'https://www.python.org/ftp/python/3.15.2/python-3.15.2-amd64.exe', 'https://www.python.org/ftp/python/3.15.2/python-3.15.2-arm64.exe'), Dependency_String('a1040151c8af7a31dcfa3d4da2648040806dfe86050622166cbebc7747f23027', '06e225a228191b0f4d1dcf6905fbb21bf9f6970d13a2ec63137ab9bee76f15aa', 'a3957667a6305f0fa4c5ce6c73def927ddcad36190b9e27eb4a04e1a9a153c93')); end;
+procedure Dependency_AddPython314; begin Dependency_AddPython('3.14', Dependency_String('https://www.python.org/ftp/python/3.14.11/python-3.14.11.exe', 'https://www.python.org/ftp/python/3.14.11/python-3.14.11-amd64.exe', 'https://www.python.org/ftp/python/3.14.11/python-3.14.11-arm64.exe'), Dependency_String('b25337568e107d111c8129b66fb1fb2f264e45149dc4979da00c3212eb670577', '6151191bc5710e215e92edd214056313415330105e563c8028b78054539dabae', '8cdefcf24ce2315a4c36d39a635fa89662d361abcf8a4f9409b45643d5e2742e')); end;
+procedure Dependency_AddPython315; begin Dependency_AddPython('3.15', Dependency_String('https://www.python.org/ftp/python/3.15.3/python-3.15.3.exe', 'https://www.python.org/ftp/python/3.15.3/python-3.15.3-amd64.exe', 'https://www.python.org/ftp/python/3.15.3/python-3.15.3-arm64.exe'), Dependency_String('79a2dc0ebe9622d908ae311cab018e692e533066539385d80339534d6418a484', 'fe13ff24929b14629d05df373260205465162c847e940ecd00afe7a30b182403', 'c548555f41f8d11653672c2e9be38a29bbb1d66cead70e80c4c8a38da5b8b5fc')); end;
 
 procedure Dependency_AddPowerShell7;
 begin
