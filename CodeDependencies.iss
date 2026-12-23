@@ -720,13 +720,13 @@ end;
 
 procedure Dependency_AddWebView2;
 begin
-  // https://developer.microsoft.com/en-us/microsoft-edge/webview2 - 159.0.4402.55
+  // https://developer.microsoft.com/en-us/microsoft-edge/webview2 - 159.0.4402.72
   Dependency_AddLatestIfMissing(not Dependency_IsWebView2Installed(HKLM32) and not Dependency_IsWebView2Installed(HKCU),
     'MicrosoftEdgeWebView2RuntimeInstaller.exe',
     '/silent /install',
     'WebView2 Runtime',
-    Dependency_StringWin('https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/68fdaf07-0f94-4821-be8f-ecda130762e3/MicrosoftEdgeWebView2RuntimeInstallerX86.exe', 'https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/43207df9-e138-4c66-b6d4-73b5f82d6702/MicrosoftEdgeWebView2RuntimeInstallerX64.exe', 'https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/3cc7f18c-c8e7-455d-b497-7977011cf328/MicrosoftEdgeWebView2RuntimeInstallerARM64.exe'),
-    Dependency_StringWin('5a9b2ae39b7326e019c89c08ee61de8bd5c0dab530f3f5e54d6ea10ecba2b14c', '00e9d4b9a1fc262393234092f4aa5ec565479caed2801d2df01634a7429674eb', '9de5d7b4c4738b43acfea5da31617f6b401c1b4ae30afbd2f52e44a1d79faa91'),
+    Dependency_StringWin('https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/3c60f33e-ae67-49f6-ba68-52eecd321c2e/MicrosoftEdgeWebView2RuntimeInstallerX86.exe', 'https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/d12b912b-206f-4527-a4ae-0133f69b69e6/MicrosoftEdgeWebView2RuntimeInstallerX64.exe', 'https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/e2661ef6-7044-484c-850c-720118900828/MicrosoftEdgeWebView2RuntimeInstallerARM64.exe'),
+    Dependency_StringWin('e23425067d153d40873338b74b808410386857641e7586761c764ae7d75efee6', '6cc7c2c8b4b220aac1d593aa80b1bec425933cfc5c57f2a0156409fc13580e01', '04e09af25ff501f46730a1557f566984d58de980a59a664acf236df4da14e529'),
     Dependency_Latest('https://go.microsoft.com/fwlink/p/?LinkId=2124703'),
     False, False);
 end;
@@ -869,13 +869,13 @@ end;
 
 procedure Dependency_AddWinAppRuntime2;
 begin
-  // https://learn.microsoft.com/en-us/windows/apps/windows-app-sdk/downloads - 2.7.0
+  // https://learn.microsoft.com/en-us/windows/apps/windows-app-sdk/downloads - 2.7.2
   Dependency_AddIfMissing(not Dependency_IsWinAppRuntimeInstalled('2'),
     'windowsappruntime2' + Dependency_ArchSuffix + '.exe',
     '--quiet',
     'Windows App Runtime 2' + Dependency_ArchTitle,
-    Dependency_String('https://aka.ms/windowsappsdk/2.7/2.7.0/windowsappruntimeinstall-x86.exe', 'https://aka.ms/windowsappsdk/2.7/2.7.0/windowsappruntimeinstall-x64.exe', 'https://aka.ms/windowsappsdk/2.7/2.7.0/windowsappruntimeinstall-arm64.exe'),
-    Dependency_String('f934a33e530281fe63e5ea21473668f8cbaea03a3f680c8ede9b701a23fae61f', 'ed1ac8aa9497473389a288017c7fc352c382ba8df6c08f36ddb5815bff283b2a', 'a29130adb909c4ca340a30bd184cd96e216797eddf8faa90e16da0be8f74bf00'),
+    Dependency_String('https://aka.ms/windowsappsdk/2.7/2.7.2/windowsappruntimeinstall-x86.exe', 'https://aka.ms/windowsappsdk/2.7/2.7.2/windowsappruntimeinstall-x64.exe', 'https://aka.ms/windowsappsdk/2.7/2.7.2/windowsappruntimeinstall-arm64.exe'),
+    Dependency_String('066963672130bcf6c2ba43b4291b39efe7631e414ab9a79b5e59a8fe5e70c805', '868f590fb7c3d714f00de4131b2c2b7108147fe3f52e4c6cb00a343918305f4f', '84bc06b877b72ff94cd3c8ab9b6864258cfc7d30a27989d47df712a27cd3d7d5'),
     False, False);
 end;
 
