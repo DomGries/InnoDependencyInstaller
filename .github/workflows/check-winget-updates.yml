@@ -122,7 +122,7 @@ jobs:
             @{ Name = 'DirectX Runtime'; Id = 'Microsoft.DirectX'; Block = Get-ProcedurePattern 'DirectX'; Url = '^https://download\.microsoft\.com/.*/dxwebsetup\.exe$' }
             @{ Name = 'OLE DB Driver 19'; Id = 'Microsoft.SQLServer.OLEDBDriver.19'; Block = Get-ProcedurePattern 'SqlOleDb19' }
             @{ Name = 'ODBC Driver 18'; Id = 'Microsoft.msodbcsql.18'; Block = Get-ProcedurePattern 'SqlOdbc18' }
-            @{ Name = 'Access Database Engine 2016'; Id = 'Microsoft.AccessDatabaseEngine2016'; Block = Get-ProcedurePattern 'AccessDatabaseEngine2016' }
+            @{ Name = 'Access Database Engine 2016'; Id = 'Microsoft.AccessDatabaseEngine.2016'; Block = Get-ProcedurePattern 'AccessDatabaseEngine2016' }
             @{ Name = 'VSTO Runtime'; Id = 'Microsoft.VSTOR'; Block = Get-ProcedurePattern 'VSTORuntime' }
             foreach ($major in 11, 17, 21, 25) {
               @{ Name = 'Microsoft OpenJDK'; Id = "Microsoft.OpenJDK.$major"; Block = Get-ProcedurePattern "Java$major"; Version = 'microsoft-jdk-(?<version>[\d.]+)(?:-\d+)?-windows' }
